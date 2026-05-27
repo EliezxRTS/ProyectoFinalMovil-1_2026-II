@@ -1,0 +1,21 @@
+<resources>
+
+    <!-- CREDENCIALES APLICATIVO -->
+    <string name="app_name">AppProyecto</string>
+    <string name="developer">EliezxRTS</string>
+    <string name="desarrollo">Desarrollado por:</string>
+    <string name="nombre_developer">Eliezer Isaí Monroy Quintero</string>
+    <string name="version">Version 0.0.1</string>
+
+    <!-- LOGIN -->
+    <string name="titulo_login">Iniciar Sesión</string>
+    <string name="lbl_usuario">Usuario</string>
+    <string name="txt_usuario">Ingrese Usuario</string>
+    <string name="lbl_password">Contraseña</string>
+    <string name="txt_password">Ingrese Contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="btn_creditos">Créditos</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

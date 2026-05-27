@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/gridLeales"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        app:columnCount="3"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Fila Sup -->
+
+        <ImageButton
+            android:id="@+id/btnLion"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/editar"/>
+
+        <ImageButton
+            android:id="@+id/btnKhan"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+        <ImageButton
+            android:id="@+id/btnRuss"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+        <!-- Fila Centro -->
+
+        <ImageButton
+            android:id="@+id/btnDorn"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+        <ImageButton
+            android:id="@+id/btnSanguinius"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+        <ImageButton
+            android:id="@+id/btnManus"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+        <!-- Fila Inf -->
+
+        <ImageButton
+            android:id="@+id/btnGuilliman"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+        <ImageButton
+            android:id="@+id/btnVulkan"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+        <ImageButton
+            android:id="@+id/btnCorax"
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_margin="4dp"
+            android:background="@null"
+            android:scaleType="centerCrop"
+            android:src="@drawable/pendiente"/>
+
+    </androidx.gridlayout.widget.GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
